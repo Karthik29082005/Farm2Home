@@ -1,0 +1,37 @@
+
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+coverage/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local machine configuration
+mongod.cfg
+
+# Code0 local metadata
+.code0/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test outputs
+playwright-report/
+test-results/
+git check-ignore server/.env
+git check-ignore mongod.cfg
+git check-ignore .code0/
+# Local machine configuration
+mongod.cfg
+.code0/
